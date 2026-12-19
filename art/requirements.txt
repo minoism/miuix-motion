@@ -1,0 +1,5 @@
+# Versions used for the original atlas build (CPython 3.12).
+numpy==2.5.5
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+skia-python==144.1

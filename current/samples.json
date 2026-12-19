@@ -1,0 +1,146 @@
+[
+  {
+    "pack": "breakbeat-125bpm",
+    "key": "Ca Kick01",
+    "name": "Ca Kick01.wav",
+    "sha256": "1ac3187d64f29fcc5e99d5abc6d910a333c95701435c5376684cd5b5a8640359"
+  },
+  {
+    "pack": "breakbeat-125bpm",
+    "key": "Ca OpHat02",
+    "name": "Ca OpHat02.wav",
+    "sha256": "4b401b54ce5cae3fc2377d760b45ead3b5be983388f7a8f98f218e8b652a5127"
+  },
+  {
+    "pack": "breakbeat-125bpm",
+    "key": "Ca Snare01",
+    "name": "Ca Snare01.wav",
+    "sha256": "f8e434afe41b7171616f7c88d72548b409d1db1cc97f4cc44d81e48fd5d0502b"
+  },
+  {
+    "pack": "breakbeat-125bpm",
+    "key": "Ca Tamb02",
+    "name": "Ca Tamb02.wav",
+    "sha256": "7455f770ab50e8953cfdf137ffc4273bd1e06bc8477722b52065710d334e5817"
+  },
+  {
+    "pack": "breakbeat-125bpm",
+    "key": "Cb ClHat02",
+    "name": "Cb ClHat02.wav",
+    "sha256": "f4fadf17d947c4c676ac5fb00337e41624201c8d251d5132e2c878eec2c8713c"
+  },
+  {
+    "pack": "breakbeat-125bpm",
+    "key": "Cb Snare02",
+    "name": "Cb Snare02.wav",
+    "sha256": "9dc91be0d68f923cc7932937cdbe56cfd1ba2b0e5b2bd73ed587901a4b3d4601"
+  },
+  {
+    "pack": "drum",
+    "key": 2,
+    "name": "FlorianGouello_CBE_Disco1_115_break_11.wav",
+    "sha256": "8e37805dc0a8e2b47d74024e5cf068d6e30cc1d5c4b4eb9142e6c1e38cd46058"
+  },
+  {
+    "pack": "drum",
+    "key": 3,
+    "name": "FlorianGouello_CBE_Disco1_115_congas_02_dry.wav",
+    "sha256": "3ffa4681ab4b6ab0792d4048ab7e5dd5ca4077a34080f9f52c2b504e05fc2a74"
+  },
+  {
+    "pack": "drum",
+    "key": 6,
+    "name": "FlorianGouello_CBE_Disco1_125_hihat_kick_loop_05.wav",
+    "sha256": "9905855d9dd3dfffe1458ea8379975ba350e492e8258e982fa8689f815f9ef07"
+  },
+  {
+    "pack": "drum",
+    "key": 10,
+    "name": "FlorianGouello_CBE_Disco2_110_congas_02_dry.wav",
+    "sha256": "a114b10a7f4141a181e5e8733c37522e8dbf222eb3bd4af0c86f8d1a5f7feb9a"
+  },
+  {
+    "pack": "drum",
+    "key": 12,
+    "name": "FlorianGouello_CBE_Disco2_120_break_10.wav",
+    "sha256": "d28efaac82d5f3f0fa80930357af4f4db85c79c5e05e5a2488226ed8718bf7f2"
+  },
+  {
+    "pack": "drum",
+    "key": 13,
+    "name": "FlorianGouello_CBE_Disco2_120_full_loop_09.wav",
+    "sha256": "980c0343567afd4b55ddf89e6389a59a8deea879155042c02da738a60e324a23"
+  },
+  {
+    "pack": "drum",
+    "key": 18,
+    "name": "FlorianGouello_CBE_Magnetic1_115_loop_16_dry.wav",
+    "sha256": "8d07ee240c472fa2eb1303fbcd3c6b4c3cd90504b960c1a1d0b4ab4cf92ff471"
+  },
+  {
+    "pack": "drum",
+    "key": 20,
+    "name": "FlorianGouello_CBE_Magnetic1_125_loop_09_dry.wav",
+    "sha256": "1a187cf19e14c4daf83f0257dc5041ea35bd6259747906971f204be6f07a410d"
+  },
+  {
+    "pack": "drum",
+    "key": 40,
+    "name": "FlorianGouello_WhiteBat70s_102_break_03_punchy.wav",
+    "sha256": "4c41c5e76a3e74d452ea61f6cc8c16f66d7a5020cfeebed82d9024c10ebb4668"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM1",
+    "name": "C110BPM1.wav",
+    "sha256": "304cbe79c90b182ab811f9ee6d2acb9eb9718f862d0239437ea7ea2091f0eba2"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM12",
+    "name": "C110BPM12.wav",
+    "sha256": "e10c3e59200e435b28c75657b799982498419d355ba4bf222be86fe8b86832a0"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM13",
+    "name": "C110BPM13.wav",
+    "sha256": "48aaa99d1eca4ee9346439232cc292b2fc3fc29d04d655e4223493a6ebe685d3"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM15",
+    "name": "C110BPM15.wav",
+    "sha256": "699653fac51d160aab2cca960d5acd44f250c8d481e375cb665577481fcdedeb"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM2",
+    "name": "C110BPM2.wav",
+    "sha256": "09a7e81b7b1a080a6b65f6d37fbe0ef91d9c0e699d334e352fedf93ce890bb2b"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM20",
+    "name": "C110BPM20.wav",
+    "sha256": "a8efd5b97d930fed4de9b088078df560d5ccd42da9802a09ca3aa8b5e4b12b30"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM3",
+    "name": "C110BPM3.wav",
+    "sha256": "e45467207b91f09a4dba29752165add30c3fea7599d0c6835c7431e4b9996bc2"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM6",
+    "name": "C110BPM6.wav",
+    "sha256": "f6e018338e2bb283097b3181bcbd509c6dbec7c07407d21db87fba858c0f1112"
+  },
+  {
+    "pack": "vocal-adlib-samples",
+    "key": "C110BPM8",
+    "name": "C110BPM8.wav",
+    "sha256": "b90cb42eb4d3e6ce6c1d4901a3b16801edba512e27047adc18f17a9531b63899"
+  }
+]

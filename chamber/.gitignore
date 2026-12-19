@@ -1,0 +1,6 @@
+__pycache__/
+*.wav
+*.npz
+.ruff_cache/
+raw/
+played.txt
